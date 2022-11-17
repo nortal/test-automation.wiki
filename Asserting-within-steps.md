@@ -3,7 +3,7 @@ It is recommended to use `com.nortal.test.asserts.ValidationService` for data va
 This service provides convenience methods for different types of assertions, supports SpringEL expressions and generates
 readable report entries.
 
-**Example with two assertions: status code is 201 and field is NOT NULL:**
+## **Example with two assertions: status code is 201 and field is NOT NULL:**
 
 ```java
 public class CertificationServicesApiStepDefs extends BaseStepDefs {
@@ -31,7 +31,7 @@ public class CertificationServicesApiStepDefs extends BaseStepDefs {
 }
 ```
 
-**Example with value comparison:**
+## **Example with value comparison:**
 
 ```java
 public class IntermediateCasApiStepDefs extends BaseStepDefs {
