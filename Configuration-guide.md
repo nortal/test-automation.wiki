@@ -10,9 +10,9 @@ Core module dependency must be added to your project before using any other modu
     </dependency>
 ```
 
-* Gradle - add the dependency in `build.gradle.kts`:
+* Gradle - add the dependency in `build.gradle`:
 ```kts
-    implementation(":test-automation-core")
+    implementation 'com.nortal.test:test-automation-core:0.1.29'
 ```
 
 Add `application-override.yml` file. Set configuration based on modules added to your project.
