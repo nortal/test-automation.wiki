@@ -19,7 +19,7 @@ Add `application-override.yml` file. Set configuration based on modules added to
 
 Below are examples of `application-override.yml` configuration for each module.
 
-The configuration file should be edited if new modules added to your project.
+The configuration file should be updated if new modules are added to your project.
 
 ### Logging configuration example:
 ```yaml
